@@ -39,7 +39,7 @@ ChatGLM**2**-6B is the second-generation version of the open-source bilingual (C
 3. **More Efficient Inference**: Based on [Multi-Query Attention](http://arxiv.org/abs/1911.02150) technique, ChatGLM2-6B has more efficient inference speed and lower GPU memory usage: under the official  implementation, the inference speed has increased by 42% compared to the first generation; under INT4 quantization, the dialogue length supported by 6G GPU memory has increased from 1K to 8K.
 4. **More Open License**: ChatGLM2-6B weights are **completely open** for academic research, and **free commercial use** is also allowed after completing the [questionnaire](https://open.bigmodel.cn/mla/form).
 
-Welcome to use the larger ChatGLM model on [chatglm.cn](https://chatglm.cn) 
+Welcome to use the larger ChatGLM model on [chatglm.cn](https://chatglm.cn)
 
 -----
 
@@ -76,7 +76,7 @@ We selected some typical Chinese and English datasets for evaluation. Below are 
 | ----- | ---- | ---- | ----- | ----- | ----- |
 | ChatGLM-6B | 38.9 | 33.3 | 48.3 | 41.3 | 38.0 |
 | ChatGLM2-6B (base) | 51.7 | 48.6 | 60.5 | 51.3 | 49.8 |
-| ChatGLM2-6B | 50.1 | 46.4	| 60.4 | 50.6 | 46.9 | 
+| ChatGLM2-6B | 50.1 | 46.4	| 60.4 | 50.6 | 46.9 |
 
 > Chat-aligned version is evaluated under zero-shot CoT (Chain-of-Thought), and Base version is evaluated under few-shot answer-only
 
@@ -117,7 +117,7 @@ Multi-Query Attention also reduces the GPU memory usage of the KV Cache during i
 
 | **Quantization** | **Encoding 2048 Tokens** | **Decoding 8192 Tokens** |
 | -------------- | --------------------- | --------------- |
-| FP16 / BF16 | 13.1 GB             | 12.8 GB             | 
+| FP16 / BF16 | 13.1 GB             | 12.8 GB             |
 | INT8           | 8.2 GB              | 8.1 GB              |
 | INT4           | 5.5 GB              | 5.1 GB              |
 
@@ -220,7 +220,7 @@ First install the additional dependency `pip install fastapi uvicorn`. The run [
 ```shell
 python api.py
 ```
-By default the api runs at the`8000`port of the local machine. You can call the API via 
+By default the api runs at the`8000`port of the local machine. You can call the API via
 ```shell
 curl -X POST "http://127.0.0.1:8000" \
      -H 'Content-Type: application/json' \
@@ -276,7 +276,7 @@ If you find our work useful, please consider citing the following papers. The te
 
 ```
 @misc{glm2024chatglm,
-      title={ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools}, 
+      title={ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools},
       author={Team GLM and Aohan Zeng and Bin Xu and Bowen Wang and Chenhui Zhang and Da Yin and Diego Rojas and Guanyu Feng and Hanlin Zhao and Hanyu Lai and Hao Yu and Hongning Wang and Jiadai Sun and Jiajie Zhang and Jiale Cheng and Jiayi Gui and Jie Tang and Jing Zhang and Juanzi Li and Lei Zhao and Lindong Wu and Lucen Zhong and Mingdao Liu and Minlie Huang and Peng Zhang and Qinkai Zheng and Rui Lu and Shuaiqi Duan and Shudan Zhang and Shulin Cao and Shuxun Yang and Weng Lam Tam and Wenyi Zhao and Xiao Liu and Xiao Xia and Xiaohan Zhang and Xiaotao Gu and Xin Lv and Xinghan Liu and Xinyi Liu and Xinyue Yang and Xixuan Song and Xunkai Zhang and Yifan An and Yifan Xu and Yilin Niu and Yuantao Yang and Yueyan Li and Yushi Bai and Yuxiao Dong and Zehan Qi and Zhaoyu Wang and Zhen Yang and Zhengxiao Du and Zhenyu Hou and Zihan Wang},
       year={2024},
       eprint={2406.12793},

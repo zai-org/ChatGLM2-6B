@@ -88,8 +88,8 @@ ChatGLM2-6B 开源模型旨在与开源社区一起推动大模型技术发展�
 | ChatGLM-6B | 38.9    | 33.3  | 48.3 | 41.3       | 38.0   |
 | ChatGLM2-6B (base) | 51.7    | 48.6  | 60.5 | 51.3       | 49.8   |
 | ChatGLM2-6B | 50.1    | 46.4	 | 60.4 | 50.6       | 46.9   |
-| ChatGLM2-12B (base) | 61.6    | 55.4	 | 73.7 | 64.2       | 59.4   | 
-| ChatGLM2-12B | 57.0    | 52.1	 | 69.3 | 58.5       | 53.2   | 
+| ChatGLM2-12B (base) | 61.6    | 55.4	 | 73.7 | 64.2       | 59.4   |
+| ChatGLM2-12B | 57.0    | 52.1	 | 69.3 | 58.5       | 53.2   |
 
 > Chat 模型使用 zero-shot CoT 的方法测试，Base 模型使用 few-shot answer only 的方法测试
 
@@ -104,7 +104,7 @@ ChatGLM2-6B 开源模型旨在与开源社区一起推动大模型技术发展�
 | ChatGLM2-12B | 38.13    | 23.43 |
 
 > 所有模型均使用 few-shot CoT 的方法测试，CoT prompt 来自 http://arxiv.org/abs/2201.11903
-> 
+>
 > \* 我们使用翻译 API 翻译了 GSM8K 中的 500 道题目和 CoT prompt 并进行了人工校对
 
 
@@ -134,7 +134,7 @@ Multi-Query Attention 同时也降低了生成过程中 KV Cache 的显存占用
 
 | **量化等级** | **编码 2048 长度的最小显存** | **生成 8192 长度的最小显存** |
 | -------------- |---------------------|---------------------|
-| FP16 / BF16 | 13.1 GB             | 12.8 GB             | 
+| FP16 / BF16 | 13.1 GB             | 12.8 GB             |
 | INT8           | 8.2 GB              | 8.1 GB              |
 | INT4           | 5.5 GB              | 5.1 GB              |
 
@@ -185,7 +185,7 @@ pip install -r requirements.txt
 ```
 其中 `transformers` 库版本推荐为 `4.30.2`，`torch` 推荐使用 2.0 及以上的版本，以获得最佳的推理性能。
 
-### 代码调用 
+### 代码调用
 
 可以通过如下代码调用 ChatGLM2-6B 模型来生成对话：
 
@@ -345,7 +345,7 @@ model = AutoModel.from_pretrained("your local path", trust_remote_code=True).to(
 from utils import load_model_on_gpus
 model = load_model_on_gpus("THUDM/chatglm2-6b", num_gpus=2)
 ```
-即可将模型部署到两张 GPU 上进行推理。你可以将 `num_gpus` 改为你希望使用的 GPU 数。默认是均匀切分的，你也可以传入 `device_map` 参数来自己指定。 
+即可将模型部署到两张 GPU 上进行推理。你可以将 `num_gpus` 改为你希望使用的 GPU 数。默认是均匀切分的，你也可以传入 `device_map` 参数来自己指定。
 
 ## 协议
 
@@ -358,7 +358,7 @@ model = load_model_on_gpus("THUDM/chatglm2-6b", num_gpus=2)
 
 ```
 @misc{glm2024chatglm,
-      title={ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools}, 
+      title={ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools},
       author={Team GLM and Aohan Zeng and Bin Xu and Bowen Wang and Chenhui Zhang and Da Yin and Diego Rojas and Guanyu Feng and Hanlin Zhao and Hanyu Lai and Hao Yu and Hongning Wang and Jiadai Sun and Jiajie Zhang and Jiale Cheng and Jiayi Gui and Jie Tang and Jing Zhang and Juanzi Li and Lei Zhao and Lindong Wu and Lucen Zhong and Mingdao Liu and Minlie Huang and Peng Zhang and Qinkai Zheng and Rui Lu and Shuaiqi Duan and Shudan Zhang and Shulin Cao and Shuxun Yang and Weng Lam Tam and Wenyi Zhao and Xiao Liu and Xiao Xia and Xiaohan Zhang and Xiaotao Gu and Xin Lv and Xinghan Liu and Xinyi Liu and Xinyue Yang and Xixuan Song and Xunkai Zhang and Yifan An and Yifan Xu and Yilin Niu and Yuantao Yang and Yueyan Li and Yushi Bai and Yuxiao Dong and Zehan Qi and Zhaoyu Wang and Zhen Yang and Zhengxiao Du and Zhenyu Hou and Zihan Wang},
       year={2024},
       eprint={2406.12793},
