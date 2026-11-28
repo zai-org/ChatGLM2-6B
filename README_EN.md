@@ -191,6 +191,14 @@ Generate dialogue with the following code:
 ```
 The implementation of the model is still in development. If you want to fix the used model implementation to ensure compatibility, you can add the `revision="v1.0"` parameter in the `from_pretrained` call. `v1.0` is the latest version number. For a complete list of versions, see [Change Log](https://huggingface.co/THUDM/chatglm2-6b#change-log).
 
+#### Load the model locally
+
+With the Hugging Face CLI installed, download the model files and weights:
+
+    hf download zai-org/chatglm2-6b --local-dir chatglm2-6b
+
+Replace `THUDM/chatglm2-6b` in both `from_pretrained` calls above with the path to the downloaded `chatglm2-6b` directory.
+
 ### Web Demo
 
 ![web-demo](resources/web-demo.gif)
@@ -259,7 +267,7 @@ model = AutoModel.from_pretrained("THUDM/chatglm2-6b", trust_remote_code=True).f
 
 For Macs (and MacBooks) with Apple Silicon, it is possible to use the MPS backend to run ChatGLM-6B on the GPU. First, you need to refer to Apple's [official instructions](https://developer.apple.com/metal/pytorch) to install PyTorch-Nightly. (The correct version number should be 2.1.0.dev2023xxxx, not 2.0.0).
 
-Currently you must [load the model locally](README_en.md#load-the-model-locally) on MacOS. Change the code to load the model from your local path, and use the mps backend:
+Currently you must [load the model locally](#load-the-model-locally) on MacOS. Change the code to load the model from your local path, and use the mps backend:
 ```python
 model = AutoModel.from_pretrained("your local path", trust_remote_code=True).to('mps')
 ```
